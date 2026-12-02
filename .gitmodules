@@ -1,0 +1,28 @@
+[submodule "pico-sdk"]
+	path = pico-sdk
+	url = https://github.com/OFTekk/pico-sdk.git/
+	branch = OFTPico
+[submodule "FreeRTOS-Kernel"]
+	path = FreeRTOS-Kernel
+	url = https://github.com/OFTekk/FreeRTOS-Kernel-Pico.git/
+	branch = OFTPico
+[submodule "Pico-PIO-USB"]
+	path = Pico-PIO-USB
+	url = https://github.com/OFTekk/Pico-PIO-USB.git/
+	branch = OFTPico
+[submodule "Renode_RP2040"]
+	path = Renode_RP2040
+	url = https://github.com/OFTekk/Renode_RP2040.git/
+	branch = OFTPico
+[submodule "renode"]
+	path = renode
+	url = https://github.com/OFTekk/renode.git/
+	branch = OFTPico
+[submodule "Renode_RP2040_PioSim"]
+	path = Renode_RP2040_PioSim
+	url = https://github.com/OFTekk/Renode_RP2040_PioSim.git/
+	branch = OFTPico
+[submodule "pyrenode3"]
+	path = pyrenode3
+	url = https://github.com/OFTekk/pyrenode3.git/
+	branch = OFTPico
