@@ -26,3 +26,7 @@
 	path = pyrenode3
 	url = https://github.com/OFTekk/pyrenode3.git/
 	branch = OFTPico
+[submodule "tinyusb"]
+	path = tinyusb
+	url = https://github.com/OFTekk/tinyusb-pico.git
+	branch = OFTPico
